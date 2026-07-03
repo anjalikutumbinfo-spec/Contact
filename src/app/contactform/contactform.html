@@ -9,31 +9,15 @@
 
             <div class="form-group">
 
-                <label>First Name*</label>
-
+                <label>Full Name*</label>
+ 
                 <input
                     type="text"
-                    placeholder="Enter First Name"
-                    formControlName="firstName">
+                    placeholder="Enter Full Name"
+                    formControlName="fullName">
 
-                <small *ngIf="submitted && form['firstName'].errors">
-                    first Name is required
-                </small>
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label>Last Name*</label>
-
-                <input
-                    type="text"
-                    placeholder="Enter Last Name"
-                    formControlName="lastName">
-
-                <small *ngIf="submitted && form['lastName'].errors">
-                    Last Name is required
+                <small *ngIf="submitted && form['fullName'].errors">
+                    full Name is required
                 </small>
 
             </div>
@@ -51,18 +35,6 @@
                 <small *ngIf="submitted && form['contactNo'].errors">
                     Valid Contact Number is required
                 </small>
-
-            </div>
-
-
-            <div class="form-group">
-
-                <label>Alternative Number</label>
-
-                <input
-                    type="text"
-                    placeholder="Enter Alternative Number"
-                    formControlName="alternativeNo">
 
             </div>
 
@@ -100,23 +72,6 @@
                 </small>
 
             </div>
-
-            <!-- Age -->
-
-            <!-- <div class="form-group">
-
-                <label>Age*</label>
-
-                <input
-                    type="number"
-                    placeholder="Enter Age"
-                    formControlName="age">
-
-                <small *ngIf="submitted && form['age'].errors">
-                    Enter valid age
-                </small>
-
-            </div> -->
 
             <!-- Success Message -->
 

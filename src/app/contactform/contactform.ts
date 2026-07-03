@@ -11,7 +11,7 @@ import { CommonModule } from '@angular/common';
 })
 export class Contactform implements OnInit {
 
-  contactForm!: FormGroup;
+  contactForm!: FormGroup; 
 
   submitted = false;
 
@@ -30,21 +30,12 @@ export class Contactform implements OnInit {
 
     this.contactForm = this.fb.group({
 
-      firstName: [
+      fullName: [
         '',
         [
           Validators.required,
           Validators.minLength(2),
-          Validators.maxLength(40)
-        ]
-      ],
-
-      lastName: [
-        '',
-        [
-          Validators.required,
-          Validators.minLength(2),
-          Validators.maxLength(20)
+          Validators.maxLength(50)
         ]
       ],
 
@@ -52,13 +43,6 @@ export class Contactform implements OnInit {
         '',
         [
           Validators.required,
-          Validators.pattern('^[0-9]{10}$')
-        ]
-      ],
-
-      alternativeNo: [
-        '',
-        [
           Validators.pattern('^[0-9]{10}$')
         ]
       ],
@@ -77,15 +61,6 @@ export class Contactform implements OnInit {
           Validators.email
         ]
       ],
-
-      // age: [
-      //   '',
-      //   [
-      //     Validators.required,
-      //     Validators.min(18),
-      //     Validators.max(100)
-      //   ]
-      // ]
 
     });
 

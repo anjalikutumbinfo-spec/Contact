@@ -4,13 +4,10 @@ import { Observable } from 'rxjs';
 
 export interface Contact {
 
-  firstName: string;
-  lastName: string;
+  fullName: string;
   contactNo: string;
-  alternativeNo: string;
   description: string;
   email: string;
-  // age: number;
 
 }
 
